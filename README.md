@@ -15,3 +15,6 @@ Machine Learning Models:
 
 Interactive dashboard developed using HTML,
 CSS, and JavaScript.
+
+The dashboard can be access through link:
+https://diabetesreadmissiondashboard.vercel.app/
