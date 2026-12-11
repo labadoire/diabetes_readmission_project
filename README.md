@@ -17,4 +17,5 @@ Interactive dashboard developed using HTML,
 CSS, and JavaScript.
 
 The dashboard can be access through link:
-https://diabetesreadmissiondashboard.vercel.app/
+[https://projectdiabetesreadmission-dashboar.vercel.app/
+](https://projectdiabetesreadmission-dashboar.vercel.app/)
